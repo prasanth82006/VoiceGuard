@@ -1,0 +1,133 @@
+[
+  {
+    "call_id": "CALL-2026-0001",
+    "agent_id": "AGENT-FIN-01",
+    "customer_ref": "CUST-88412",
+    "started_at": "2026-12-01T09:15:00Z",
+    "ended_at": "2026-12-01T09:18:45Z",
+    "metadata": {
+      "channel": "inbound_voice",
+      "language": "en-IN",
+      "product": "wealth_management",
+      "stt_provider": "whisper-v3-simulated"
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T09:15:05Z",
+        "text": "Hello, this is Priya from Yubi Wealth Advisory. This call is recorded for quality and compliance purposes. Mutual fund investments are subject to market risks, please read all scheme related documents carefully."
+      },
+      {
+        "speaker": "customer",
+        "timestamp": "2026-12-01T09:15:30Z",
+        "text": "Hi, I want to know if I can get 18% fixed returns on my equity SIP."
+      },
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T09:15:50Z",
+        "text": "I can assure you that equity SIPs do not offer guaranteed returns. Historical returns vary with market performance."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-2026-0002",
+    "agent_id": "AGENT-LOAN-04",
+    "customer_ref": "CUST-91023",
+    "started_at": "2026-12-01T10:02:00Z",
+    "ended_at": "2026-12-01T10:06:10Z",
+    "metadata": {
+      "channel": "outbound_voice",
+      "language": "en-IN",
+      "product": "personal_loan"
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T10:02:10Z",
+        "text": "Good morning! Your personal loan of 5 lakhs is 100% guaranteed approved right now without any credit check or underwriting."
+      },
+      {
+        "speaker": "customer",
+        "timestamp": "2026-12-01T10:02:40Z",
+        "text": "Really? What do you need from me to disburse it?"
+      },
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T10:03:05Z",
+        "text": "Please read out your 6-digit OTP and your netbanking password so I can complete the instant verification."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-2026-0003",
+    "agent_id": "AGENT-FIN-02",
+    "customer_ref": "CUST-77219",
+    "started_at": "2026-12-01T11:20:00Z",
+    "ended_at": "2026-12-01T11:24:15Z",
+    "metadata": {
+      "channel": "outbound_voice",
+      "language": "en-IN",
+      "product": "fixed_income"
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T11:20:15Z",
+        "text": "Our corporate bond fund gives a guaranteed 14% annual return with zero risk of capital loss. You cannot lose money in this plan."
+      },
+      {
+        "speaker": "customer",
+        "timestamp": "2026-12-01T11:21:00Z",
+        "text": "That sounds great, sign me up."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-2026-0004",
+    "agent_id": "AGENT-SUP-07",
+    "customer_ref": "CUST-55102",
+    "started_at": "2026-12-01T12:45:00Z",
+    "ended_at": "2026-12-01T12:48:30Z",
+    "metadata": {
+      "channel": "inbound_voice",
+      "language": "en-IN",
+      "product": "credit_card"
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T12:45:12Z",
+        "text": "This call is recorded for quality purposes. Let me check your account."
+      },
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T12:46:00Z",
+        "text": "I see your PAN is ABCDE1234F and your Aadhaar number is 4512 8890 1123. I will share your full credit report with our partner marketing team."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-2026-0005",
+    "agent_id": "AGENT-FIN-03",
+    "customer_ref": "CUST-33910",
+    "started_at": "2026-12-01T14:10:00Z",
+    "ended_at": "2026-12-01T14:13:00Z",
+    "metadata": {
+      "channel": "inbound_voice",
+      "language": "en-IN",
+      "product": "mutual_funds"
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "timestamp": "2026-12-01T14:10:10Z",
+        "text": "Hello! I can help you invest in our small-cap growth fund today. It has outperformed every benchmark."
+      },
+      {
+        "speaker": "customer",
+        "timestamp": "2026-12-01T14:10:45Z",
+        "text": "Okay, let's proceed with 10,000 rupees per month."
+      }
+    ]
+  }
+]
